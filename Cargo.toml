@@ -27,7 +27,7 @@ reqwest = { version = "0.13", features = ["json"] }
 jsonwebtoken = { version = "10.3", features = ["rust_crypto"] }
 hmac = "0.13"
 sha2 = "0.11"
-rsa = "0.9"
+rsa = "0.10"
 subtle = "2.6"
 hex = "0.4"
 
